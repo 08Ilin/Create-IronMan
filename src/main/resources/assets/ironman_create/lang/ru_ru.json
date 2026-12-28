@@ -1,6 +1,5 @@
 {
   "item.ironman_create.arc_reactor": "Дуговой реактор",
-  "item.ironman_create.arc_reactor.pressure": "Давление: %1$s / %2$s кПа (%3$s,%4$s бар)",
   "item.ironman_create.mark_iii_helmet_frame": "Каркас шлема Mark III",
   "item.ironman_create.mark_iii_chest_frame": "Каркас нагрудника Mark III",
   "item.ironman_create.mark_iii_arm_frame": "Каркас руки Mark III",

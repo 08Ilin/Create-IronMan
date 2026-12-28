@@ -12,3 +12,23 @@
 - Armor and joints are separated into named groups.
 - The arc reactor is represented by a placeholder housing; add emissive/glowing materials in the game implementation.
 - This is editable starter geometry, not a finished animated or textured model.
+
+
+## Geometry update — Mark III blockout v0.2
+
+The current editable source contains 52 cube elements (23 added armor details over the initial 29-element blockout). Added parts include:
+- split clavicle and sternum armor, chest trim, and a two-layer Arc Reactor bezel/lens;
+- separate left/right shoulder shells, bicep plates, forearm dorsal plates, and wrist cuffs;
+- front thigh plates, knee caps, shin armor, and boot toe shells.
+
+The new parts are grouped under the existing torso, left/right arm, and leg hierarchy. Names are descriptive so they can be selected and refined independently in the Outliner.
+
+### Current limitations
+
+This remains a **geometry blockout**, not a finished Mark III asset: cubes do not yet have UV layouts or assigned textures/materials, and the model has not been exported to a Minecraft runtime format. The project currently uses Blockbench's generic `free` model format as an editable source. Before in-game use, the geometry must be adapted to the chosen renderer/model pipeline and connected to armor item rendering.
+
+Recommended next modeling pass:
+1. refine silhouette and proportions, especially helmet faceplate and shoulder-to-torso transitions;
+2. create UV mapping and a 128×128 or 256×256 atlas;
+3. paint red enamel, gold alloy, dark mechanical joints, and emissive reactor/glow layers as separate material regions;
+4. export and test the armor parts in the NeoForge 1.21.1 rendering pipeline.

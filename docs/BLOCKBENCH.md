@@ -32,3 +32,10 @@ Recommended next modeling pass:
 2. create UV mapping and a 128×128 or 256×256 atlas;
 3. paint red enamel, gold alloy, dark mechanical joints, and emissive reactor/glow layers as separate material regions;
 4. export and test the armor parts in the NeoForge 1.21.1 rendering pipeline.
+
+
+## Silver default finish — Mark III variant
+
+An additional editable variant is available at `models/blockbench/mark3_silver.bbmodel`. It preserves the 52-part Mark III geometry and names the intended default finish: brushed silver armor plates, dark gunmetal joints, and cyan Arc Reactor/eye details. The original `mark3.bbmodel` remains unchanged.
+
+**Important:** both files are still geometry blockouts. The silver finish is the design target, not yet a baked texture or in-game material. UV mapping, a silver/gunmetal/cyan texture atlas, and Minecraft armor rendering still need to be implemented.

@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"ironman_create:block/suit_assembly_station"},"facing=east":{"model":"ironman_create:block/suit_assembly_station","y":90},"facing=south":{"model":"ironman_create:block/suit_assembly_station","y":180},"facing=west":{"model":"ironman_create:block/suit_assembly_station","y":270}}}

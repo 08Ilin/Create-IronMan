@@ -1,10 +1,12 @@
 package dev.ironmancreate;
 
+import net.minecraft.world.item.ArmorItem;
+import net.minecraft.world.item.ArmorMaterials;
 import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-/** Initial component registry. These are crafting components, not wearable armor yet. */
+/** Crafting components and the first wearable Mark III armor prototype. */
 public final class SuitItems {
     public static final DeferredRegister.Items ITEMS =
             DeferredRegister.createItems(IronManCreate.MOD_ID);
@@ -21,6 +23,19 @@ public final class SuitItems {
             ITEMS.registerSimpleItem("mark_iii_leg_frame", new Item.Properties().stacksTo(1));
     public static final DeferredItem<Item> MARK_III_BOOT_FRAME =
             ITEMS.registerSimpleItem("mark_iii_boot_frame", new Item.Properties().stacksTo(1));
+
+    public static final DeferredItem<ArmorItem> MARK_III_HELMET =
+            ITEMS.register("mark_iii_helmet", () -> new ArmorItem(
+                    ArmorMaterials.IRON, ArmorItem.Type.HELMET, new Item.Properties()));
+    public static final DeferredItem<ArmorItem> MARK_III_CHESTPLATE =
+            ITEMS.register("mark_iii_chestplate", () -> new ArmorItem(
+                    ArmorMaterials.IRON, ArmorItem.Type.CHESTPLATE, new Item.Properties()));
+    public static final DeferredItem<ArmorItem> MARK_III_LEGGINGS =
+            ITEMS.register("mark_iii_leggings", () -> new ArmorItem(
+                    ArmorMaterials.IRON, ArmorItem.Type.LEGGINGS, new Item.Properties()));
+    public static final DeferredItem<ArmorItem> MARK_III_BOOTS =
+            ITEMS.register("mark_iii_boots", () -> new ArmorItem(
+                    ArmorMaterials.IRON, ArmorItem.Type.BOOTS, new Item.Properties()));
 
     private SuitItems() {}
 }

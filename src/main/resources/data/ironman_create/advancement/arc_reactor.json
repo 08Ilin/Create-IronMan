@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {"id": "ironman_create:arc_reactor"},
+    "title": {"translate": "advancements.ironman_create.arc_reactor.title"},
+    "description": {"translate": "advancements.ironman_create.arc_reactor.description"},
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "reactor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["ironman_create:arc_reactor"]}]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": ["ironman_create:mark_iii_chestplate"]
+  }
+}

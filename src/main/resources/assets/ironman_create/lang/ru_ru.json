@@ -14,5 +14,7 @@
   "advancements.ironman_create.first_armor.title": "Первые шаги",
   "advancements.ironman_create.first_armor.description": "Соберите первую часть брони Mark III",
   "advancements.ironman_create.full_suit.title": "Гений, миллиардер, филантроп",
-  "advancements.ironman_create.full_suit.description": "Соберите полный комплект брони Mark III"
+  "advancements.ironman_create.full_suit.description": "Соберите полный комплект брони Mark III",
+  "block.ironman_create.suit_assembly_station": "Станция сборки брони Mark III",
+  "item.ironman_create.suit_assembly_station": "Станция сборки брони Mark III"
 }

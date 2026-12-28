@@ -20,8 +20,7 @@ public final class SuitCreativeTabs {
                         output.accept(SuitItems.MARK_III_HELMET_FRAME.get());
                         output.accept(SuitItems.MARK_III_CHEST_FRAME.get());
                         output.accept(SuitItems.MARK_III_ARM_FRAME.get());
-                        output.accept(SuitItems.MARK_III_LEG_FRAME.get());
-                        output.accept(SuitItems.MARK_III_BOOT_FRAME.get());
+                        output.accept(SuitItems.MARK_III_LOWER_BODY_FRAME.get());
                         output.accept(SuitItems.MARK_III_HELMET.get());
                         output.accept(SuitItems.MARK_III_CHESTPLATE.get());
                         output.accept(SuitItems.MARK_III_LEGGINGS.get());

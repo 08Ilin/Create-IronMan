@@ -13,6 +13,8 @@ public final class IronManCreate {
 
     public IronManCreate(IEventBus modEventBus, ModContainer modContainer) {
         SuitDataComponents.COMPONENTS.register(modEventBus);
+        SuitBlocks.BLOCKS.register(modEventBus);
+        SuitBlockEntities.BLOCK_ENTITY_TYPES.register(modEventBus);
         SuitItems.ITEMS.register(modEventBus);
         SuitCreativeTabs.CREATIVE_MODE_TABS.register(modEventBus);
         LOGGER.info("Create - IronMan initialized");

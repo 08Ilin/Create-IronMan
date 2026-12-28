@@ -2,11 +2,12 @@ package dev.ironmancreate;
 
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.ArmorMaterials;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-/** Crafting components and the first wearable Mark III armor prototype. */
+/** Crafting components, wearable Mark III armor, and the Create-powered workstation. */
 public final class SuitItems {
     public static final DeferredRegister.Items ITEMS =
             DeferredRegister.createItems(IronManCreate.MOD_ID);
@@ -36,6 +37,10 @@ public final class SuitItems {
     public static final DeferredItem<ArmorItem> MARK_III_BOOTS =
             ITEMS.register("mark_iii_boots", () -> new ArmorItem(
                     ArmorMaterials.IRON, ArmorItem.Type.BOOTS, new Item.Properties().stacksTo(1)));
+
+    public static final DeferredItem<BlockItem> SUIT_ASSEMBLY_STATION =
+            ITEMS.register("suit_assembly_station", () -> new BlockItem(
+                    SuitBlocks.SUIT_ASSEMBLY_STATION.get(), new Item.Properties()));
 
     private SuitItems() {}
 }

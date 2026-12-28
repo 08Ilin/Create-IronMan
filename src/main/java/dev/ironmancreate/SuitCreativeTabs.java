@@ -17,6 +17,7 @@ public final class SuitCreativeTabs {
                     .icon(() -> SuitItems.ARC_REACTOR.get().getDefaultInstance())
                     .displayItems((parameters, output) -> {
                         output.accept(SuitItems.ARC_REACTOR.get());
+                        output.accept(SuitItems.SUIT_ASSEMBLY_STATION.get());
                         output.accept(SuitItems.MARK_III_HELMET_FRAME.get());
                         output.accept(SuitItems.MARK_III_CHEST_FRAME.get());
                         output.accept(SuitItems.MARK_III_ARM_FRAME.get());

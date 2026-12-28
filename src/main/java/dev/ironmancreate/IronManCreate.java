@@ -13,6 +13,7 @@ public final class IronManCreate {
 
     public IronManCreate(IEventBus modEventBus, ModContainer modContainer) {
         SuitItems.ITEMS.register(modEventBus);
-        LOGGER.info("Iron Man: Create Engineering initialized");
+        SuitCreativeTabs.CREATIVE_MODE_TABS.register(modEventBus);
+        LOGGER.info("Create - IronMan initialized");
     }
 }

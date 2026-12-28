@@ -8,13 +8,17 @@ An early-stage fan mod project focused on a modular Mark III Iron Man suit and e
 
 - NeoForge mod entry point and item registration.
 - Six crafting components: Arc Reactor, helmet frame, chest frame, arm frame, leg frame, and boot frame.
-- Four wearable Mark III armor items: helmet, chestplate, leggings, and boots.
+- Four wearable Mark III armor items: helmet, chestplate, leggings, and boots. Each armor piece has a stack limit of 1.
+- Crafting frames stack to 64; the Arc Reactor is a single-item component.
+- Three progression advancements: Heart of the Armor, First Steps, and Genius, Billionaire, Philanthropist.
 - Shaped crafting recipes for the components and wearable armor pieces.
 - English and Russian item localization.
 - Placeholder item icons currently reuse vanilla Minecraft item textures.
 - Editable Blockbench Mark III geometry blockout with 52 cube elements.
 
 The wearable armor currently uses vanilla iron armor material and vanilla armor rendering. Custom red-and-gold item textures, the in-game 3D suit model, animated parts, and custom armor rendering are not implemented yet.
+
+The current armor pieces are still prototype iron armor: they have vanilla iron armor stats and rendering. A custom energy system, suit abilities, and the 3D Blockbench model are not connected to gameplay yet.
 
 ## Planned development
 

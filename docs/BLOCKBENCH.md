@@ -25,7 +25,7 @@ The new parts are grouped under the existing torso, left/right arm, and leg hier
 
 ### Current limitations
 
-This remains a **geometry blockout**, not a finished Mark III asset: cubes do not yet have UV layouts or assigned textures/materials, and the model has not been exported to a Minecraft runtime format. The project currently uses Blockbench's generic `free` model format as an editable source. Before in-game use, the geometry must be adapted to the chosen renderer/model pipeline and connected to armor item rendering.
+This remains a **geometry blockout**, not a finished Mark III asset. All 52 cubes now have six face definitions and non-degenerate dimensions so the geometry can render in Blockbench. Faces currently use placeholder UV rectangles and have no assigned texture; create a UV atlas and assign it before export. The model has not been exported to a Minecraft runtime format. The project currently uses Blockbench's generic `free` model format as an editable source. Before in-game use, the geometry must be adapted to the chosen renderer/model pipeline and connected to armor item rendering.
 
 Recommended next modeling pass:
 1. refine silhouette and proportions, especially helmet faceplate and shoulder-to-torso transitions;
@@ -38,4 +38,4 @@ Recommended next modeling pass:
 
 An additional editable variant is available at `models/blockbench/mark3_silver.bbmodel`. It preserves the 52-part Mark III geometry and names the intended default finish: brushed silver armor plates, dark gunmetal joints, and cyan Arc Reactor/eye details. The original `mark3.bbmodel` remains unchanged.
 
-**Important:** both files are still geometry blockouts. The silver finish is the design target, not yet a baked texture or in-game material. UV mapping, a silver/gunmetal/cyan texture atlas, and Minecraft armor rendering still need to be implemented.
+**Important:** both files are still geometry blockouts. The silver finish is the design target, not yet a baked texture or in-game material. A silver/gunmetal/cyan texture atlas, UV painting, and Minecraft armor rendering still need to be implemented.

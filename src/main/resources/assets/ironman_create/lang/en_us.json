@@ -9,5 +9,11 @@
   "item.ironman_create.mark_iii_chestplate": "Mark III Chestplate",
   "item.ironman_create.mark_iii_leggings": "Mark III Leggings",
   "item.ironman_create.mark_iii_boots": "Mark III Boots",
-  "itemGroup.ironman_create.main": "Create - IronMan"
+  "itemGroup.ironman_create.main": "Create - IronMan",
+  "advancements.ironman_create.arc_reactor.title": "Heart of the Armor",
+  "advancements.ironman_create.arc_reactor.description": "Craft the Arc Reactor — the power source for your future suit",
+  "advancements.ironman_create.first_armor.title": "First Step to Mark III",
+  "advancements.ironman_create.first_armor.description": "Craft your first piece of Mark III armor",
+  "advancements.ironman_create.full_suit.title": "I Am Iron Man",
+  "advancements.ironman_create.full_suit.description": "Assemble the complete Mark III armor set"
 }

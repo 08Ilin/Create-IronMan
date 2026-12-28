@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["GAG", "GFG", "GGG"],
+  "key": {
+    "G": {"item": "minecraft:gold_ingot"},
+    "A": {"item": "ironman_create:arc_reactor"},
+    "F": {"item": "ironman_create:mark_iii_chest_frame"}
+  },
+  "result": {"id": "ironman_create:mark_iii_chestplate", "count": 1}
+}

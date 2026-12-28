@@ -27,6 +27,6 @@ jobs:
       - name: Upload mod jar
         uses: actions/upload-artifact@v4
         with:
-          name: ironman-create-engineering-${{ github.sha }}
+          name: Create - IronMan-${{ github.sha }}
           path: build/libs/*.jar
           if-no-files-found: error

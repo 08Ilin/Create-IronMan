@@ -21,10 +21,8 @@ public final class SuitItems {
             ITEMS.registerSimpleItem("mark_iii_chest_frame", new Item.Properties().stacksTo(64));
     public static final DeferredItem<Item> MARK_III_ARM_FRAME =
             ITEMS.registerSimpleItem("mark_iii_arm_frame", new Item.Properties().stacksTo(64));
-    public static final DeferredItem<Item> MARK_III_LEG_FRAME =
-            ITEMS.registerSimpleItem("mark_iii_leg_frame", new Item.Properties().stacksTo(64));
-    public static final DeferredItem<Item> MARK_III_BOOT_FRAME =
-            ITEMS.registerSimpleItem("mark_iii_boot_frame", new Item.Properties().stacksTo(64));
+    public static final DeferredItem<Item> MARK_III_LOWER_BODY_FRAME =
+            ITEMS.registerSimpleItem("mark_iii_lower_body_frame", new Item.Properties().stacksTo(64));
 
     public static final DeferredItem<ArmorItem> MARK_III_HELMET =
             ITEMS.register("mark_iii_helmet", () -> new ArmorItem(

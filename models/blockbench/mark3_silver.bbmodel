@@ -1,0 +1,1694 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "Iron Man Mark III - Silver Prototype",
+  "model_identifier": "ironman_create_mark3_silver",
+  "visible_box": [
+    -8,
+    0,
+    -8,
+    8,
+    32,
+    8
+  ],
+  "variable_placeholders": "Default finish: brushed silver armor plates, dark gunmetal joints, cyan Arc Reactor and eye lenses. Geometry blockout; UVs and texture atlas are a separate next pass.",
+  "resolution": {
+    "width": 128,
+    "height": 128
+  },
+  "elements": [
+    {
+      "name": "Chest core",
+      "from": [
+        -4,
+        12,
+        -2
+      ],
+      "to": [
+        4,
+        20,
+        2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0003",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Upper chest plate L",
+      "from": [
+        -4.5,
+        16,
+        -2.5
+      ],
+      "to": [
+        -0.2,
+        20,
+        2.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0004",
+      "type": "cube",
+      "inflate": 0.1
+    },
+    {
+      "name": "Upper chest plate R",
+      "from": [
+        0.2,
+        16,
+        -2.5
+      ],
+      "to": [
+        4.5,
+        20,
+        2.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0005",
+      "type": "cube",
+      "inflate": 0.1
+    },
+    {
+      "name": "Abdominal armor",
+      "from": [
+        -3.5,
+        9,
+        -1.8
+      ],
+      "to": [
+        3.5,
+        15,
+        1.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0006",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Arc reactor housing",
+      "from": [
+        -1.5,
+        14,
+        -2.9
+      ],
+      "to": [
+        1.5,
+        17,
+        -2.2
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0007",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Back armor",
+      "from": [
+        -4,
+        12,
+        1.8
+      ],
+      "to": [
+        4,
+        20,
+        3.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0008",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Helmet shell",
+      "from": [
+        -3.5,
+        22,
+        -2.5
+      ],
+      "to": [
+        3.5,
+        29,
+        2.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0010",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Face plate",
+      "from": [
+        -2.5,
+        23,
+        -3
+      ],
+      "to": [
+        2.5,
+        27,
+        -2.4
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0011",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left eye slit",
+      "from": [
+        -2.1,
+        26,
+        -3.15
+      ],
+      "to": [
+        -0.4,
+        26.45,
+        -2.95
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0012",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right eye slit",
+      "from": [
+        0.4,
+        26,
+        -3.15
+      ],
+      "to": [
+        2.1,
+        26.45,
+        -2.95
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0013",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Jaw plate",
+      "from": [
+        -2,
+        22.5,
+        -2.8
+      ],
+      "to": [
+        2,
+        24,
+        -2.3
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0014",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left shoulder",
+      "from": [
+        -7,
+        17,
+        -2.5
+      ],
+      "to": [
+        -4,
+        20,
+        2.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0017",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left upper arm",
+      "from": [
+        -7,
+        12,
+        -2
+      ],
+      "to": [
+        -5,
+        17,
+        2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0018",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left elbow joint",
+      "from": [
+        -7,
+        11,
+        -2
+      ],
+      "to": [
+        -5,
+        13,
+        2
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0019",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left forearm",
+      "from": [
+        -7,
+        6,
+        -2.2
+      ],
+      "to": [
+        -5,
+        11,
+        2.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0020",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left palm",
+      "from": [
+        -7,
+        3,
+        -1.8
+      ],
+      "to": [
+        -5,
+        6,
+        1.8
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0021",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right shoulder",
+      "from": [
+        5,
+        17,
+        -2.5
+      ],
+      "to": [
+        8,
+        20,
+        2.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0023",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right upper arm",
+      "from": [
+        5,
+        12,
+        -2
+      ],
+      "to": [
+        7,
+        17,
+        2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0024",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right elbow joint",
+      "from": [
+        5,
+        11,
+        -2
+      ],
+      "to": [
+        7,
+        13,
+        2
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0025",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right forearm",
+      "from": [
+        5,
+        6,
+        -2.2
+      ],
+      "to": [
+        7,
+        11,
+        2.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0026",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right palm",
+      "from": [
+        5,
+        3,
+        -1.8
+      ],
+      "to": [
+        7,
+        6,
+        1.8
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0027",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left hip",
+      "from": [
+        -4,
+        7,
+        -2
+      ],
+      "to": [
+        -1,
+        10,
+        2
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0030",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left thigh",
+      "from": [
+        -4,
+        2,
+        -2
+      ],
+      "to": [
+        -1,
+        7,
+        2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0031",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left knee",
+      "from": [
+        -4,
+        1.2,
+        -2.3
+      ],
+      "to": [
+        -1,
+        3,
+        -2.3
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0032",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left boot",
+      "from": [
+        -4,
+        -3,
+        -3
+      ],
+      "to": [
+        -1,
+        1,
+        2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0033",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right hip",
+      "from": [
+        1,
+        7,
+        -2
+      ],
+      "to": [
+        4,
+        10,
+        2
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0035",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right thigh",
+      "from": [
+        1,
+        2,
+        -2
+      ],
+      "to": [
+        4,
+        7,
+        2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0036",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right knee",
+      "from": [
+        1,
+        1.2,
+        -2.3
+      ],
+      "to": [
+        4,
+        3,
+        -2.3
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0037",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right boot",
+      "from": [
+        1,
+        -3,
+        -3
+      ],
+      "to": [
+        4,
+        1,
+        2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0038",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left clavicle armor",
+      "from": [
+        -4.3,
+        18.2,
+        -2.8
+      ],
+      "to": [
+        -0.4,
+        20.1,
+        -2.15
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0039",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right clavicle armor",
+      "from": [
+        0.4,
+        18.2,
+        -2.8
+      ],
+      "to": [
+        4.3,
+        20.1,
+        -2.15
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0040",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Central sternum ridge",
+      "from": [
+        -0.45,
+        17.1,
+        -2.75
+      ],
+      "to": [
+        0.45,
+        20.2,
+        -2.35
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0041",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Lower chest trim L",
+      "from": [
+        -3.4,
+        15.2,
+        -2.15
+      ],
+      "to": [
+        -0.35,
+        16,
+        -1.95
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0042",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Lower chest trim R",
+      "from": [
+        0.35,
+        15.2,
+        -2.15
+      ],
+      "to": [
+        3.4,
+        16,
+        -1.95
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0043",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Reactor outer bezel",
+      "from": [
+        -1.9,
+        14.2,
+        -3.15
+      ],
+      "to": [
+        1.9,
+        17.1,
+        -2.85
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0044",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Reactor inner lens",
+      "from": [
+        -1.15,
+        14.85,
+        -3.25
+      ],
+      "to": [
+        1.15,
+        16.45,
+        -3.12
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0045",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left shoulder shell",
+      "from": [
+        -7.3,
+        17.1,
+        -2.3
+      ],
+      "to": [
+        -4.2,
+        20.1,
+        2.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0046",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left bicep armor",
+      "from": [
+        -6.2,
+        14.4,
+        -2.1
+      ],
+      "to": [
+        -4.4,
+        17.2,
+        1.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0047",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left forearm dorsal plate",
+      "from": [
+        -6.8,
+        10.5,
+        -2.55
+      ],
+      "to": [
+        -4.3,
+        14.4,
+        -1.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0048",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left wrist cuff",
+      "from": [
+        -6.7,
+        9.8,
+        -2.1
+      ],
+      "to": [
+        -4.25,
+        10.7,
+        1.65
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0049",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right shoulder shell",
+      "from": [
+        4.2,
+        17.1,
+        -2.3
+      ],
+      "to": [
+        7.3,
+        20.1,
+        2.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0050",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right bicep armor",
+      "from": [
+        4.4,
+        14.4,
+        -2.1
+      ],
+      "to": [
+        6.2,
+        17.2,
+        1.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0051",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right forearm dorsal plate",
+      "from": [
+        4.3,
+        10.5,
+        -2.55
+      ],
+      "to": [
+        6.8,
+        14.4,
+        -1.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0052",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right wrist cuff",
+      "from": [
+        4.25,
+        9.8,
+        -2.1
+      ],
+      "to": [
+        6.7,
+        10.7,
+        1.65
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0053",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left thigh front plate",
+      "from": [
+        -3.7,
+        5.8,
+        -2.05
+      ],
+      "to": [
+        -0.35,
+        9.8,
+        -1.55
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0054",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right thigh front plate",
+      "from": [
+        0.35,
+        5.8,
+        -2.05
+      ],
+      "to": [
+        3.7,
+        9.8,
+        -1.55
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0055",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left knee cap",
+      "from": [
+        -3.3,
+        4.1,
+        -2.35
+      ],
+      "to": [
+        -0.5,
+        6.2,
+        -1.65
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0056",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right knee cap",
+      "from": [
+        0.5,
+        4.1,
+        -2.35
+      ],
+      "to": [
+        3.3,
+        6.2,
+        -1.65
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0057",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left shin armor",
+      "from": [
+        -3.15,
+        1.1,
+        -1.95
+      ],
+      "to": [
+        -0.55,
+        4.5,
+        -1.45
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0058",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right shin armor",
+      "from": [
+        0.55,
+        1.1,
+        -1.95
+      ],
+      "to": [
+        3.15,
+        4.5,
+        -1.45
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0059",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Left boot toe shell",
+      "from": [
+        -3.25,
+        0.1,
+        -3
+      ],
+      "to": [
+        -0.35,
+        1.5,
+        -1
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0060",
+      "type": "cube",
+      "inflate": 0
+    },
+    {
+      "name": "Right boot toe shell",
+      "from": [
+        0.35,
+        0.1,
+        -3
+      ],
+      "to": [
+        3.25,
+        1.5,
+        -1
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "uuid": "imce-0061",
+      "type": "cube",
+      "inflate": 0
+    }
+  ],
+  "outliner": [
+    {
+      "name": "Mark III",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "color": 0,
+      "uuid": "imce-0001",
+      "children": [
+        {
+          "name": "Torso & Arc Reactor",
+          "origin": [
+            0,
+            12,
+            0
+          ],
+          "color": 1,
+          "uuid": "imce-0002",
+          "children": [
+            "imce-0003",
+            "imce-0004",
+            "imce-0005",
+            "imce-0006",
+            "imce-0007",
+            "imce-0008",
+            "imce-0039",
+            "imce-0040",
+            "imce-0041",
+            "imce-0042",
+            "imce-0043",
+            "imce-0044",
+            "imce-0045"
+          ]
+        },
+        {
+          "name": "Helmet Mark III",
+          "origin": [
+            0,
+            24,
+            0
+          ],
+          "color": 0,
+          "uuid": "imce-0009",
+          "children": [
+            "imce-0010",
+            "imce-0011",
+            "imce-0012",
+            "imce-0013",
+            "imce-0014"
+          ]
+        },
+        {
+          "name": "Arms & articulated joints",
+          "origin": [
+            0,
+            16,
+            0
+          ],
+          "color": 1,
+          "uuid": "imce-0015",
+          "children": [
+            {
+              "name": "Left arm",
+              "origin": [
+                -5,
+                17,
+                0
+              ],
+              "color": 0,
+              "uuid": "imce-0016",
+              "children": [
+                "imce-0017",
+                "imce-0018",
+                "imce-0019",
+                "imce-0020",
+                "imce-0021",
+                "imce-0046",
+                "imce-0047",
+                "imce-0048",
+                "imce-0049"
+              ]
+            },
+            {
+              "name": "Right arm",
+              "origin": [
+                5,
+                17,
+                0
+              ],
+              "color": 1,
+              "uuid": "imce-0022",
+              "children": [
+                "imce-0023",
+                "imce-0024",
+                "imce-0025",
+                "imce-0026",
+                "imce-0027",
+                "imce-0050",
+                "imce-0051",
+                "imce-0052",
+                "imce-0053"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Legs & articulated joints",
+          "origin": [
+            0,
+            6,
+            0
+          ],
+          "color": 0,
+          "uuid": "imce-0028",
+          "children": [
+            {
+              "name": "Left leg",
+              "origin": [
+                -2,
+                7,
+                0
+              ],
+              "color": 1,
+              "uuid": "imce-0029",
+              "children": [
+                "imce-0030",
+                "imce-0031",
+                "imce-0032",
+                "imce-0033"
+              ]
+            },
+            {
+              "name": "Right leg",
+              "origin": [
+                2,
+                7,
+                0
+              ],
+              "color": 0,
+              "uuid": "imce-0034",
+              "children": [
+                "imce-0035",
+                "imce-0036",
+                "imce-0037",
+                "imce-0038"
+              ]
+            },
+            "imce-0054",
+            "imce-0055",
+            "imce-0056",
+            "imce-0057",
+            "imce-0058",
+            "imce-0059",
+            "imce-0060",
+            "imce-0061"
+          ]
+        }
+      ]
+    }
+  ]
+}

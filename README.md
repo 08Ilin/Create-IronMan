@@ -11,15 +11,15 @@ An early-stage fan mod project focused on a modular Mark III Iron Man suit and e
 - Four wearable Mark III armor items: helmet, chestplate, leggings, and boots. Each armor piece has a stack limit of 1.
 - Crafting frames stack to 64; the Arc Reactor is a single-item component.
 - Three progression advancements: Heart of the Armor, First Steps, and Genius, Billionaire, Philanthropist.
-- Arc Reactor stores pressure per item using a persistent, synchronized data component. Its vessel capacity is 1,000 kPa (10 bar); new reactors start pressurized, and the item tooltip displays kPa and bar.
+- Arc Reactor stores energy per item using a persistent, synchronized data component (10,000 units maximum); new reactors start fully charged, and the charge is shown by a cyan item bar.
 - Shaped crafting recipes for the components and wearable armor pieces.
 - English and Russian item localization.
-- Placeholder item icons currently reuse vanilla Minecraft item textures.
-- Editable Blockbench Mark III geometry blockout with 52 cube elements, including a separate silver-default variant.
+- Item icons are still placeholders and some currently reuse vanilla Minecraft item textures.
+- Editable Blockbench Mark III geometry blockout with 52 cubes per variant; cube faces are now defined so the models render in Blockbench, including a separate silver-default variant.
 
-The wearable armor currently uses vanilla iron armor material and vanilla armor rendering. Custom red-and-gold item textures, the in-game 3D suit model, animated parts, and custom armor rendering are not implemented yet.
+The wearable armor currently uses vanilla iron armor material and vanilla armor rendering. Finished silver/gunmetal/cyan textures, custom inventory icons, the in-game 3D suit model, animated parts, and custom armor rendering are not implemented yet.
 
-The current armor pieces are still prototype iron armor: they have vanilla iron armor stats and rendering. The Arc Reactor now has a pressure-vessel data layer with bounded pressure intake and release methods. Create-powered compressor charging, suit pressure consumption, abilities, and the 3D Blockbench model are not connected to gameplay yet.
+The current armor pieces are still prototype iron armor: they have vanilla iron armor stats and rendering. The Arc Reactor has a bounded energy data layer with energy intake and extraction methods. Create-powered compressor charging, suit pressure consumption, abilities, and the 3D Blockbench model are not connected to gameplay yet.
 
 ## Planned development
 
@@ -47,7 +47,7 @@ The JAR is written to `build/libs/`. GitHub Actions runs the same build on pushe
 
 ## Blockbench model
 
-Open `models/blockbench/mark3.bbmodel` or the silver-default variant `models/blockbench/mark3_silver.bbmodel` in Blockbench. Both are editable 52-cube geometry blockouts, not finished textured game models; the silver/gunmetal/cyan finish still needs a UV-mapped texture atlas.
+Open `models/blockbench/mark3.bbmodel` or the silver-default variant `models/blockbench/mark3_silver.bbmodel` in Blockbench. Both are editable 52-cube geometry blockouts with six faces defined per cube. They are not finished textured game models; the silver/gunmetal/cyan finish still needs a UV-mapped texture atlas.
 
 ## Target environment
 

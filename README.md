@@ -6,7 +6,7 @@ An early-stage fan mod project focused on a mechanical Mark III Iron Man suit.
 
 ## Project status
 
-This repository currently contains the editable Blockbench starter model and project documentation. The model is a structured low-poly/blockout foundation, not a finished high-poly or game-ready armor asset.
+This repository currently contains the editable Blockbench starter model and project documentation. The model now contains 52 editable cube elements, including separate chest/reac­tor details, shoulder and forearm armor, thigh plates, knee caps, shin guards, and boot shells. It is still a geometry blockout: UVs, final materials/textures, and the in-game renderer integration are not complete.
 
 Planned features:
 - Mark III armor set (helmet, chestplate, leggings, boots)

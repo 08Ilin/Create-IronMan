@@ -11,7 +11,7 @@ An early-stage fan mod project focused on a modular Mark III Iron Man suit and e
 - Four wearable Mark III armor items: helmet, chestplate, leggings, and boots. Each armor piece has a stack limit of 1.
 - Crafting frames stack to 64; the Arc Reactor is a single-item component.
 - Three progression advancements: Heart of the Armor, First Steps, and Genius, Billionaire, Philanthropist.
-- Arc Reactor energy is stored per item using a persistent, synchronized data component. New reactors start fully charged at 10,000 energy, and the item tooltip displays the current charge.
+- Arc Reactor stores pressure per item using a persistent, synchronized data component. Its vessel capacity is 1,000 kPa (10 bar); new reactors start pressurized, and the item tooltip displays kPa and bar.
 - Shaped crafting recipes for the components and wearable armor pieces.
 - English and Russian item localization.
 - Placeholder item icons currently reuse vanilla Minecraft item textures.
@@ -19,7 +19,7 @@ An early-stage fan mod project focused on a modular Mark III Iron Man suit and e
 
 The wearable armor currently uses vanilla iron armor material and vanilla armor rendering. Custom red-and-gold item textures, the in-game 3D suit model, animated parts, and custom armor rendering are not implemented yet.
 
-The current armor pieces are still prototype iron armor: they have vanilla iron armor stats and rendering. The Arc Reactor now has the first data layer for an energy system, including bounded receive/extract methods. In-world charging, suit energy consumption, abilities, and the 3D Blockbench model are not connected to gameplay yet.
+The current armor pieces are still prototype iron armor: they have vanilla iron armor stats and rendering. The Arc Reactor now has a pressure-vessel data layer with bounded pressure intake and release methods. Create-powered compressor charging, suit pressure consumption, abilities, and the 3D Blockbench model are not connected to gameplay yet.
 
 ## Planned development
 

@@ -1,0 +1,36 @@
+{
+  "parent": "ironman_create:first_armor",
+  "display": {
+    "icon": {"id": "ironman_create:mark_iii_chestplate"},
+    "title": {"translate": "advancements.ironman_create.full_suit.title"},
+    "description": {"translate": "advancements.ironman_create.full_suit.description"},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["ironman_create:mark_iii_helmet"]}]}
+    },
+    "chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["ironman_create:mark_iii_chestplate"]}]}
+    },
+    "leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["ironman_create:mark_iii_leggings"]}]}
+    },
+    "boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["ironman_create:mark_iii_boots"]}]}
+    }
+  },
+  "requirements": [
+    ["helmet"],
+    ["chestplate"],
+    ["leggings"],
+    ["boots"]
+  ]
+}

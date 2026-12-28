@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" G ", "RNR", " I "],
+  "key": {
+    "G": {"item": "minecraft:gold_ingot"},
+    "R": {"item": "minecraft:redstone"},
+    "N": {"item": "minecraft:nether_star"},
+    "I": {"item": "minecraft:iron_ingot"}
+  },
+  "result": {"id": "ironman_create:arc_reactor", "count": 1}
+}

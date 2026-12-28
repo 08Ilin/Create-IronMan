@@ -12,6 +12,7 @@ public final class IronManCreate {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public IronManCreate(IEventBus modEventBus, ModContainer modContainer) {
+        SuitDataComponents.COMPONENTS.register(modEventBus);
         SuitItems.ITEMS.register(modEventBus);
         SuitCreativeTabs.CREATIVE_MODE_TABS.register(modEventBus);
         LOGGER.info("Create - IronMan initialized");

@@ -1,32 +1,36 @@
-# Iron Man: Create Engineering
+# Create - IronMan
 
-Minecraft 1.21.1 • NeoForge • Create / Create Aeronautics
+Minecraft 1.21.1 • NeoForge 21.1.235 • Java 21
 
-An early-stage fan mod project focused on a mechanical Mark III Iron Man suit.
+An early-stage fan mod project focused on a modular Mark III Iron Man suit and engineering-inspired progression.
 
-## Project status
+## Current prototype
 
-The repository now contains a NeoForge 1.21.1 / Java 21 Gradle project foundation, a main mod entry point, six registered Mark III crafting components, English and Russian item names, placeholder vanilla item icons, and starter crafting recipes.
+- NeoForge mod entry point and item registration.
+- Six crafting components: Arc Reactor, helmet frame, chest frame, arm frame, leg frame, and boot frame.
+- Four wearable Mark III armor items: helmet, chestplate, leggings, and boots.
+- Shaped crafting recipes for the components and wearable armor pieces.
+- English and Russian item localization.
+- Placeholder item icons currently reuse vanilla Minecraft item textures.
+- Editable Blockbench Mark III geometry blockout with 52 cube elements.
 
-The Blockbench Mark III model contains 52 editable cube elements. It is still a geometry blockout: UVs, final materials/textures, and the in-game armor renderer are not complete.
+The wearable armor currently uses vanilla iron armor material and vanilla armor rendering. Custom red-and-gold item textures, the in-game 3D suit model, animated parts, and custom armor rendering are not implemented yet.
 
-**Build status:** GitHub Actions build workflow has been added, but no successful workflow run has been observed yet. Do not treat this prototype as a verified release JAR.
+## Planned development
 
-## Current prototype content
+1. Replace placeholder icons and armor rendering with original Mark III visuals.
+2. Implement the Arc Reactor energy and suit module systems.
+3. Add repulsors, flight controls, and helmet HUD.
+4. Build an engineering workstation and integrate Create.
+5. Investigate and implement Create Aeronautics integration after confirming compatible versions and APIs.
 
-- Arc Reactor component
-- Mark III helmet, chest, arm, leg, and boot frames
-- Basic crafting recipes using vanilla materials
-- English and Russian localization
-- NeoForge Gradle build configuration targeting Java 21
+Create and Create Aeronautics are not runtime dependencies yet. The project does not copy code, assets, or progression from other mods.
 
-The registered frames are currently crafting components, not wearable armor. Create and Create Aeronautics are target integrations and are not yet declared as runtime dependencies; their exact compatible artifact versions still need to be pinned and tested.
-
-## Build locally
+## Build
 
 Requirements:
 - JDK 21 (64-bit)
-- Gradle 8.12
+- Gradle 9.2.1
 
 From the repository root:
 
@@ -34,30 +38,19 @@ From the repository root:
 gradle --no-daemon clean build
 ```
 
-The mod JAR, if the build succeeds, will be written to `build/libs/`.
-
-GitHub Actions is configured to run the same build on pushes and pull requests to `main`, and to upload the JAR as a workflow artifact.
+The JAR is written to `build/libs/`. GitHub Actions runs the same build on pushes and pull requests to `main` and uploads the JAR as an artifact.
 
 ## Blockbench model
 
-Open `models/blockbench/mark3.bbmodel` in Blockbench. The model uses separate outliner groups for major armor sections so they can be edited independently.
-
-## Planned features
-
-- Wearable Mark III armor with custom renderer and animated parts
-- Modular suit slots and per-part appearance customization
-- Arc Reactor energy system
-- Repulsors and flight
-- HUD and suit diagnostics
-- Create engineering workstation and Create Aeronautics integration
+Open `models/blockbench/mark3.bbmodel` in Blockbench. The current file is an editable geometry blockout, not a finished textured game model.
 
 ## Target environment
 
 - Minecraft 1.21.1
-- NeoForge
-- Create
-- Create Aeronautics
+- NeoForge 21.1.235
+- Java 21
+- Create and Create Aeronautics (planned integrations)
 
-## License
+## License and trademarks
 
-See repository license before redistributing. Iron Man and related names/designs are the property of their respective rights holders. This is an unofficial fan project.
+See the repository license before redistributing. Iron Man and related names/designs are the property of their respective rights holders. This is an unofficial fan project.

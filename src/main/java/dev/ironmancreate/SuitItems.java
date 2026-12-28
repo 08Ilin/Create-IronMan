@@ -12,7 +12,9 @@ public final class SuitItems {
             DeferredRegister.createItems(IronManCreate.MOD_ID);
 
     public static final DeferredItem<Item> ARC_REACTOR =
-            ITEMS.registerSimpleItem("arc_reactor", new Item.Properties().stacksTo(1));
+            ITEMS.register("arc_reactor", () -> new ArcReactorItem(new Item.Properties()
+                    .stacksTo(1)
+                    .component(SuitDataComponents.ARC_REACTOR_ENERGY.get(), ArcReactorItem.MAX_ENERGY)));
     public static final DeferredItem<Item> MARK_III_HELMET_FRAME =
             ITEMS.registerSimpleItem("mark_iii_helmet_frame", new Item.Properties().stacksTo(64));
     public static final DeferredItem<Item> MARK_III_CHEST_FRAME =

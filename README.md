@@ -15,7 +15,7 @@ An early-stage fan mod project focused on a modular Mark III Iron Man suit and e
 - Shaped crafting recipes for the components and wearable armor pieces.
 - English and Russian item localization.
 - Placeholder item icons currently reuse vanilla Minecraft item textures.
-- Editable Blockbench Mark III geometry blockout with 52 cube elements.
+- Editable Blockbench Mark III geometry blockout with 52 cube elements, including a separate silver-default variant.
 
 The wearable armor currently uses vanilla iron armor material and vanilla armor rendering. Custom red-and-gold item textures, the in-game 3D suit model, animated parts, and custom armor rendering are not implemented yet.
 
@@ -47,7 +47,7 @@ The JAR is written to `build/libs/`. GitHub Actions runs the same build on pushe
 
 ## Blockbench model
 
-Open `models/blockbench/mark3.bbmodel` in Blockbench. The current file is an editable geometry blockout, not a finished textured game model.
+Open `models/blockbench/mark3.bbmodel` or the silver-default variant `models/blockbench/mark3_silver.bbmodel` in Blockbench. Both are editable 52-cube geometry blockouts, not finished textured game models; the silver/gunmetal/cyan finish still needs a UV-mapped texture atlas.
 
 ## Target environment
 

@@ -14,16 +14,16 @@ An early-stage fan mod project focused on a modular Mark III Iron Man suit and e
 - Arc Reactor stores energy per item using a persistent, synchronized data component (10,000 units maximum); new reactors start fully charged, and the charge is shown by a cyan item bar.
 - Shaped crafting recipes for the components and wearable armor pieces.
 - English and Russian item localization.
-- Item icons are still placeholders and some currently reuse vanilla Minecraft item textures.
+- Original 32×32 pixel-art item icons for the Arc Reactor, all five frame components, and all four wearable armor items. The Arc Reactor icon is a circular silver housing with a cyan-white core; armor icons use a brushed-silver/gunmetal palette.
 - Editable Blockbench Mark III geometry blockout with 52 cubes per variant; cube faces are now defined so the models render in Blockbench, including a separate silver-default variant.
 
-The wearable armor currently uses vanilla iron armor material and vanilla armor rendering. Finished silver/gunmetal/cyan textures, custom inventory icons, the in-game 3D suit model, animated parts, and custom armor rendering are not implemented yet.
+The wearable armor still uses vanilla iron armor material and vanilla armor rendering when equipped; the custom silver visuals currently apply to inventory item icons only. The Blockbench model remains an editable geometry source and is not yet connected to the in-game armor renderer. Custom UV-mapped armor-layer textures and renderer integration remain future work.
 
 The current armor pieces are still prototype iron armor: they have vanilla iron armor stats and rendering. The Arc Reactor has a bounded energy data layer with energy intake and extraction methods. Create-powered compressor charging, suit pressure consumption, abilities, and the 3D Blockbench model are not connected to gameplay yet.
 
 ## Planned development
 
-1. Replace placeholder icons and armor rendering with original Mark III visuals.
+1. Connect the silver Mark III Blockbench geometry and custom armor-layer textures to in-game armor rendering.
 2. Implement the Arc Reactor energy and suit module systems.
 3. Add repulsors, flight controls, and helmet HUD.
 4. Build an engineering workstation and integrate Create.

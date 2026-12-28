@@ -7,14 +7,14 @@ An early-stage fan mod project focused on a modular Mark III Iron Man suit and e
 ## Current prototype
 
 - NeoForge mod entry point and item registration.
-- Six crafting components: Arc Reactor, helmet frame, chest frame, arm frame, leg frame, and boot frame.
+- Five crafting components: Arc Reactor, helmet frame, chest frame, arm frame, and one combined lower-body frame for legs and boots.
 - Four wearable Mark III armor items: helmet, chestplate, leggings, and boots. Each armor piece has a stack limit of 1.
 - Crafting frames stack to 64; the Arc Reactor is a single-item component.
 - Three progression advancements: Heart of the Armor, First Steps, and Genius, Billionaire, Philanthropist.
 - Arc Reactor stores energy per item using a persistent, synchronized data component (10,000 units maximum); new reactors start fully charged, and the charge is shown by a cyan item bar.
 - Shaped crafting recipes for the components and wearable armor pieces.
 - English and Russian item localization.
-- Original 32×32 pixel-art item icons for the Arc Reactor, all five frame components, and all four wearable armor items. The Arc Reactor icon is a circular silver housing with a cyan-white core; armor icons use a brushed-silver/gunmetal palette.
+- Original 32×32 pixel-art item icons for the Arc Reactor, all four frame components, and all four wearable armor items. The Arc Reactor icon is a circular silver housing with a cyan-white core; armor icons use a brushed-silver/gunmetal palette.
 - Editable Blockbench Mark III geometry blockout with 52 cubes per variant; cube faces are now defined so the models render in Blockbench, including a separate silver-default variant.
 
 The wearable armor still uses vanilla iron armor material and vanilla armor rendering when equipped; the custom silver visuals currently apply to inventory item icons only. The Blockbench model remains an editable geometry source and is not yet connected to the in-game armor renderer. Custom UV-mapped armor-layer textures and renderer integration remain future work.

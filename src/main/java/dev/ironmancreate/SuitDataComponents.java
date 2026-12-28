@@ -12,9 +12,9 @@ public final class SuitDataComponents {
     public static final DeferredRegister.DataComponents COMPONENTS =
             DeferredRegister.createDataComponents(Registries.DATA_COMPONENT_TYPE, IronManCreate.MOD_ID);
 
-    public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> ARC_REACTOR_PRESSURE =
-            COMPONENTS.registerComponentType("arc_reactor_pressure", builder -> builder
-                    .persistent(Codec.intRange(0, ArcReactorItem.MAX_PRESSURE))
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> ARC_REACTOR_ENERGY =
+            COMPONENTS.registerComponentType("arc_reactor_energy", builder -> builder
+                    .persistent(Codec.intRange(0, ArcReactorItem.MAX_ENERGY))
                     .networkSynchronized(ByteBufCodecs.VAR_INT));
 
     private SuitDataComponents() {}

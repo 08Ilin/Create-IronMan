@@ -1,0 +1,27 @@
+{
+  "parent": "ironman_create:arc_reactor",
+  "display": {
+    "icon": {"id": "ironman_create:mark_iii_helmet"},
+    "title": {"translate": "advancements.ironman_create.first_armor.title"},
+    "description": {"translate": "advancements.ironman_create.first_armor.description"},
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["ironman_create:mark_iii_helmet"]}]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ironman_create:mark_iii_helmet",
+      "ironman_create:mark_iii_leggings",
+      "ironman_create:mark_iii_boots"
+    ]
+  }
+}
